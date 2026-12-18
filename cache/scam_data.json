@@ -235,23 +235,23 @@
     "price": 0.02918288,
     "mcap": 345683891,
     "fdv": 2943254091,
-    "vol": 36259514,
-    "n_prices": 146,
+    "vol": 43577886,
+    "n_prices": 145,
     "cmc_slug": "monad",
-    "oi_usd": 41898612.402004935,
-    "oi_pct_mcap": 20.163991876731604,
+    "oi_usd": 45040719.90457477,
+    "oi_pct_mcap": 21.395240243427267,
     "funding": {
       "amount": null,
       "investors": []
     },
-    "circ_supply": 25941971873.0,
-    "total_supply": 101963914253.0,
+    "circ_supply": 25943790345.0,
+    "total_supply": 101968759468.0,
     "max_supply": 114166666695.0,
     "ath_price": 0.04882901,
-    "circ_ratio": 0.2544230678378133,
-    "peak_mcap": 1266720804.0064356,
+    "circ_ratio": 0.25442881212202767,
+    "peak_mcap": 1266809598.1939085,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553461.1353874,
+    "refreshed_at": 1797594191.7018652,
     "price_guarded": true
   },
   "H": {
@@ -321,8 +321,8 @@
     "price": 0.01428674,
     "mcap": 28841971,
     "fdv": 142887639,
-    "vol": 2602318,
-    "n_prices": 152,
+    "vol": 1878347,
+    "n_prices": 151,
     "cmc_slug": null,
     "funding": {
       "amount": null,
@@ -335,7 +335,7 @@
     "circ_ratio": 0.2060173732,
     "peak_mcap": 508137730.650336,
     "supply_source": "coingecko",
-    "refreshed_at": 1797541637.750652,
+    "refreshed_at": 1797594025.9603775,
     "price_guarded": true
   },
   "UB": {
@@ -362,15 +362,15 @@
     "price": 0.095159,
     "mcap": 237810010,
     "fdv": 951240040,
-    "vol": 3064664,
-    "n_prices": 168,
+    "vol": 3511684,
+    "n_prices": 166,
     "cmc_slug": "unibase",
     "funding": {
       "amount": null,
       "investors": []
     },
-    "oi_usd": 39859347.18673415,
-    "oi_pct_mcap": 18.964950730167157,
+    "oi_usd": 39083180.912126645,
+    "oi_pct_mcap": 19.349265353763762,
     "circ_supply": 2500000000.0,
     "total_supply": 10000000000.0,
     "max_supply": 10000000000.0,
@@ -378,7 +378,7 @@
     "circ_ratio": 0.25,
     "peak_mcap": 608892500.0,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797541690.5308177,
+    "refreshed_at": 1797594031.890178,
     "price_guarded": true
   },
   "DEXE": {
@@ -408,8 +408,8 @@
     "vol": 4024523,
     "n_prices": 146,
     "cmc_slug": "dexe",
-    "oi_usd": 9699896.501413602,
-    "oi_pct_mcap": 12.821269449793776,
+    "oi_usd": 9196720.570259133,
+    "oi_pct_mcap": 12.419896143743813,
     "funding": {
       "amount": null,
       "investors": []
@@ -421,7 +421,7 @@
     "circ_ratio": 0.8676670706898192,
     "peak_mcap": 4095423240.0168815,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797541725.0717323,
+    "refreshed_at": 1797594084.0945168,
     "price_guarded": true
   },
   "VVV": {
@@ -445,26 +445,26 @@
     "chain": "base",
     "contract": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
     "image": "https://coin-images.coingecko.com/coins/images/54023/small/VVV_Token_Transparent.png?1741856877",
-    "price": 26.31,
-    "mcap": 1305741328,
-    "fdv": 2141048621,
-    "vol": 35030247,
+    "price": 26.54,
+    "mcap": 1316594707,
+    "fdv": 2158806523,
+    "vol": 35197829,
     "n_prices": 181,
     "cmc_slug": "venice-token",
     "funding": {
       "amount": null,
       "investors": []
     },
-    "oi_usd": 189813963.50763053,
-    "oi_pct_mcap": 14.477911790118908,
-    "circ_supply": 49880187.31334473,
-    "total_supply": 81362554.15126163,
+    "oi_usd": 199493628.9485483,
+    "oi_pct_mcap": 15.05324167959653,
+    "circ_supply": 49882096.70823945,
+    "total_supply": 81364602.61392877,
     "max_supply": null,
     "ath_price": 34.53,
-    "circ_ratio": 0.6130607357853118,
-    "peak_mcap": 1722362867.9297936,
+    "circ_ratio": 0.6130687683061351,
+    "peak_mcap": 1722428799.3355083,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553349.6426182
+    "refreshed_at": 1797594102.7929842
   },
   "LIT": {
     "symbol": "LIT",
@@ -487,14 +487,14 @@
     "chain": "ethereum",
     "contract": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
     "image": "https://coin-images.coingecko.com/coins/images/71121/small/lighter.png?1765888098",
-    "price": 2.44,
-    "mcap": 610300124,
-    "fdv": 2397037423,
-    "vol": 46519380,
+    "price": 2.46,
+    "mcap": 615490140,
+    "fdv": 2417421923,
+    "vol": 31317237,
     "n_prices": 181,
     "cmc_slug": "lighter",
-    "oi_usd": 301434761.75004846,
-    "oi_pct_mcap": 49.35930818354111,
+    "oi_usd": 296826462.8627674,
+    "oi_pct_mcap": 48.21603738941443,
     "funding": {
       "amount": null,
       "investors": []
@@ -506,7 +506,7 @@
     "circ_ratio": 0.25,
     "peak_mcap": 1965000000.0,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553355.4852593,
+    "refreshed_at": 1797594108.97123,
     "price_guarded": true
   },
   "KAS": {
@@ -533,23 +533,23 @@
     "price": 0.02903105,
     "mcap": 807263507,
     "fdv": 807280417,
-    "vol": 7000244,
+    "vol": 6106003,
     "n_prices": 146,
     "cmc_slug": "kaspa",
-    "oi_usd": 48896195.93797359,
-    "oi_pct_mcap": 7.919382360156595,
+    "oi_usd": 44893285.93558899,
+    "oi_pct_mcap": 7.3892689723628004,
     "funding": {
       "amount": null,
       "investors": []
     },
-    "circ_supply": 27864615866.826283,
-    "total_supply": 27864615866.826283,
+    "circ_supply": 27865372470.240166,
+    "total_supply": 27865372470.240166,
     "max_supply": 28704026601.0,
     "ath_price": 0.207411,
     "circ_ratio": 1.0,
-    "peak_mcap": 5779427841.554306,
+    "peak_mcap": 5779584769.424983,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553426.5249248,
+    "refreshed_at": 1797594180.3520188,
     "price_guarded": true
   },
   "GUA": {
@@ -583,8 +583,8 @@
       "amount": null,
       "investors": []
     },
-    "oi_usd": 1876892.4327164665,
-    "oi_pct_mcap": 723.2925391758058,
+    "oi_usd": 968733.2651507283,
+    "oi_pct_mcap": 250.52851145115068,
     "circ_supply": 125000000.0,
     "total_supply": 1000000000.0,
     "max_supply": 1000000000.0,
@@ -592,7 +592,7 @@
     "circ_ratio": 0.125,
     "peak_mcap": 210000000.0,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553504.5134962,
+    "refreshed_at": 1797594243.9054446,
     "price_guarded": true
   },
   "AERO": {
@@ -619,23 +619,23 @@
     "price": 0.610003,
     "mcap": 187763886,
     "fdv": 1224658104,
-    "vol": 5162999,
+    "vol": 5680259,
     "n_prices": 140,
     "cmc_slug": "aerodrome-finance",
-    "oi_usd": 56105876.822871685,
-    "oi_pct_mcap": 18.75814247347751,
+    "oi_usd": 56990777.41475605,
+    "oi_pct_mcap": 18.82125936302199,
     "funding": {
       "amount": null,
       "investors": []
     },
-    "circ_supply": 841015963.7422956,
-    "total_supply": 2174700633.5697355,
+    "circ_supply": 843562696.845965,
+    "total_supply": 2175183557.377399,
     "max_supply": null,
     "ath_price": 2.32,
-    "circ_ratio": 0.3867272353536687,
-    "peak_mcap": 1951157035.8821256,
+    "circ_ratio": 0.3878121889920139,
+    "peak_mcap": 1957065456.6826386,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553511.3273351,
+    "refreshed_at": 1797594262.7754247,
     "price_guarded": true
   },
   "BILL": {
@@ -662,11 +662,11 @@
     "price": 0.01096044,
     "mcap": 26612004,
     "fdv": 109604627,
-    "vol": 1664740,
+    "vol": 1710797,
     "n_prices": 123,
     "cmc_slug": "billions-network",
-    "oi_usd": 5632418.019359129,
-    "oi_pct_mcap": 64.9108160967366,
+    "oi_usd": 5575731.538667884,
+    "oi_pct_mcap": 65.62387687724373,
     "funding": {
       "amount": null,
       "investors": []
@@ -678,7 +678,7 @@
     "circ_ratio": 0.2428194444,
     "peak_mcap": 566922697.8129,
     "supply_source": "coinmarketcap",
-    "refreshed_at": 1797553517.579649,
+    "refreshed_at": 1797594291.6936805,
     "price_guarded": true
   },
   "SIREN": {
@@ -706,7 +706,7 @@
     "mcap": 14474629,
     "fdv": 14474629,
     "vol": 1682882,
-    "n_prices": 180,
+    "n_prices": 179,
     "cmc_slug": null,
     "funding": {
       "amount": null,
@@ -719,7 +719,7 @@
     "circ_ratio": 1.0,
     "peak_mcap": 1610587043.223676,
     "supply_source": "coingecko",
-    "refreshed_at": 1797553569.729937,
+    "refreshed_at": 1797594333.507179,
     "price_guarded": true
   },
   "PIEVERSE": {
@@ -1159,21 +1159,21 @@
     "name": "Velvet",
     "chain": "binance-smart-chain",
     "contract": "0x8b194370825e37b33373e74a41009161808c1488",
-    "price": 0.058485,
-    "mcap": 27725575,
-    "fdv": 58485129,
-    "vol": 2294534,
+    "price": 0.058424,
+    "mcap": 27714569,
+    "fdv": 58461913,
+    "vol": 2361524,
     "circ_supply": 474061955.87189376,
     "total_supply": 1000000000.0,
     "max_supply": 1000000000.0,
     "ath_price": 2.08,
     "supply_source": "coinmarketcap",
     "n_prices": 181,
-    "oi_usd": 15610394.766595857,
-    "oi_pct_mcap": 56.323634246075386,
+    "oi_usd": 15612888.065982718,
+    "oi_pct_mcap": 56.402388973219445,
     "circ_ratio": 0.47406195587189376,
     "peak_mcap": 986048868.213539,
-    "refreshed_at": 1797553432.1196291,
+    "refreshed_at": 1797594186.1882284,
     "price_guarded": true
   },
   "COLLECT": {
@@ -1198,11 +1198,11 @@
     "ath_price": 0.116018,
     "supply_source": "coinmarketcap",
     "n_prices": 181,
-    "oi_usd": 12723612.604004929,
-    "oi_pct_mcap": 39.990954118985854,
+    "oi_usd": 12618405.327604884,
+    "oi_pct_mcap": 40.06644075685308,
     "circ_ratio": 0.37778333333333336,
     "peak_mcap": 131489000.3,
-    "refreshed_at": 1797553407.929053,
+    "refreshed_at": 1797594161.8997238,
     "price_guarded": true
   }
 }
